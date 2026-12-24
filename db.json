@@ -1,0 +1,124 @@
+{
+  "$schema": "./node_modules/json-server/schema.json",
+  "articles": [
+    {
+      "id": "1",
+      "title": "Ganzkörperplan für Anfänger",
+      "category": "Training",
+      "date": "2026-12-20",
+      "excerpt": "Zwei bis drei Einheiten pro Woche reichen für den Einstieg.",
+      "content": "Ein Ganzkörperplan trainiert in jeder Einheit alle großen Muskelgruppen. Das ist ideal, wenn du nur zwei- bis dreimal pro Woche Zeit hast.\n\nStarte mit Kniebeugen, Liegestützen, Rudern und Unterarmstütz. Mach von jeder Übung zwei bis drei Durchgänge und achte zuerst auf eine saubere Ausführung."
+    },
+    {
+      "id": "2",
+      "title": "Die häufigsten Fehler bei Kniebeugen",
+      "category": "Training",
+      "date": "2026-12-17",
+      "excerpt": "Kleine Korrekturen machen die Übung sauberer.",
+      "content": "Viele gehen zu schnell nach unten und verlieren dabei die Spannung im Rumpf. Auch Fersen, die sich vom Boden lösen, kommen oft vor.\n\nÜbe die Bewegung zuerst ohne Gewicht und langsam. Ein Video von der Seite hilft dir, Fehler selbst zu erkennen."
+    },
+    {
+      "id": "3",
+      "title": "Training zu Hause ohne Geräte",
+      "category": "Training",
+      "date": "2026-12-14",
+      "excerpt": "Für ein gutes Training brauchst du nur etwas Platz.",
+      "content": "Mit dem eigenen Körpergewicht kannst du überall trainieren. Kniebeugen, Ausfallschritte, Liegestütze und Unterarmstütz sind eine gute Grundlage.\n\nWird eine Übung zu leicht, mach sie langsamer oder wähle eine schwierigere Variante."
+    },
+    {
+      "id": "4",
+      "title": "Eiweiß im Alltag",
+      "category": "Ernährung",
+      "date": "2026-12-11",
+      "excerpt": "Welche Lebensmittel viel Eiweiß liefern.",
+      "content": "Eiweiß ist ein wichtiger Baustein für deine Muskeln. Gute Quellen sind Hülsenfrüchte, Quark, Joghurt, Eier, Fisch und Tofu.\n\nPlane zu jeder Mahlzeit eine Eiweißquelle ein. So musst du nicht lange rechnen."
+    },
+    {
+      "id": "5",
+      "title": "Meal Prep für die Arbeitswoche",
+      "category": "Ernährung",
+      "date": "2026-12-08",
+      "excerpt": "Einmal kochen, mehrere Tage gut essen.",
+      "content": "Koche am Sonntag eine größere Menge Reis oder Kartoffeln und bereite Gemüse vor. Daraus stellst du unter der Woche schnell verschiedene Gerichte zusammen.\n\nFülle die Portionen in gut schließende Dosen und stell sie in den Kühlschrank. Was du erst später essen möchtest, frierst du ein."
+    },
+    {
+      "id": "6",
+      "title": "Gesund einkaufen mit kleinem Budget",
+      "category": "Ernährung",
+      "date": "2026-12-05",
+      "excerpt": "Gutes Essen muss nicht teuer sein.",
+      "content": "Haferflocken, Linsen, Kartoffeln und Gemüse der Saison sind günstig und vielseitig. Tiefkühlgemüse ist eine praktische Ergänzung.\n\nSchreib vor dem Einkauf einen kurzen Essensplan. So kaufst du nur, was du wirklich brauchst."
+    },
+    {
+      "id": "7",
+      "title": "Overnight Oats in fünf Minuten",
+      "category": "Rezepte",
+      "date": "2026-12-02",
+      "excerpt": "Ein Frühstück, das morgens schon fertig ist.",
+      "content": "Verrühre 50 g Haferflocken mit 150 ml Milch oder Haferdrink und zwei Löffeln Joghurt. Stell alles über Nacht in den Kühlschrank.\n\nAm Morgen kommen Obst und ein paar Nüsse dazu. Fertig ist dein Frühstück."
+    },
+    {
+      "id": "8",
+      "title": "Schnelle Bowl mit viel Eiweiß",
+      "category": "Rezepte",
+      "date": "2026-11-29",
+      "excerpt": "Kichererbsen, Reis und Gemüse in einer Schüssel.",
+      "content": "Gib gekochten Reis in eine Schüssel und leg Kichererbsen, Gurke, Paprika und Edamame darauf.\n\nFür die Soße verrührst du Joghurt mit Zitronensaft, Salz und Pfeffer. Tofu oder Ei passen ebenfalls gut dazu."
+    },
+    {
+      "id": "9",
+      "title": "Warum Schlaf zum Training gehört",
+      "category": "Erholung",
+      "date": "2026-11-26",
+      "excerpt": "Pausen sind ein Teil des Trainings.",
+      "content": "Nach dem Training braucht dein Körper Zeit, um sich zu erholen. Schlaf spielt dabei eine wichtige Rolle.\n\nGeh möglichst immer zur gleichen Zeit ins Bett und leg das Handy eine halbe Stunde vorher weg."
+    },
+    {
+      "id": "10",
+      "title": "Was tun bei Muskelkater?",
+      "category": "Erholung",
+      "date": "2026-11-23",
+      "excerpt": "Leichte Bewegung statt voller Belastung.",
+      "content": "Muskelkater entsteht oft nach ungewohnten Übungen und vergeht meist nach einigen Tagen von selbst.\n\nEin Spaziergang oder lockeres Radfahren tut vielen gut. Bei starken oder anhaltenden Schmerzen solltest du ärztlichen Rat einholen."
+    },
+    {
+      "id": "11",
+      "title": "Dranbleiben, wenn die Lust fehlt",
+      "category": "Motivation",
+      "date": "2026-11-20",
+      "excerpt": "So überstehst du Tage ohne Motivation.",
+      "content": "Nimm dir an schlechten Tagen nur zehn Minuten vor. Oft machst du dann doch weiter, und wenn nicht, hast du trotzdem etwas getan.\n\nFeste Termine helfen mehr als gute Vorsätze. Trag dein Training deshalb in den Kalender ein."
+    },
+    {
+      "id": "12",
+      "title": "Kleine Gewohnheiten für den Alltag",
+      "category": "Motivation",
+      "date": "2026-11-17",
+      "excerpt": "Kleine Schritte, die du wirklich durchhältst.",
+      "content": "Nimm die Treppe, geh in der Mittagspause eine Runde und stell dir ein Glas Wasser an den Schreibtisch.\n\nFang mit einer einzigen Gewohnheit an. Erst wenn sie selbstverständlich ist, kommt die nächste dazu."
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "articleId": "1",
+      "author": "Anna",
+      "text": "Genau so einen einfachen Plan habe ich gesucht.",
+      "createdAt": "2026-12-21T09:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "articleId": "1",
+      "author": "Ben",
+      "text": "Reichen zwei Einheiten auch auf Dauer?",
+      "createdAt": "2026-12-21T17:05:00.000Z"
+    },
+    {
+      "id": "3",
+      "articleId": "7",
+      "author": "Anna",
+      "text": "Mit Zimt schmeckt es noch besser.",
+      "createdAt": "2026-12-03T07:15:00.000Z"
+    }
+  ]
+}
