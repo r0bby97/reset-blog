@@ -1,12 +1,19 @@
-function App() {
-  return (
-    <main className="mx-auto max-w-5xl px-4 py-12">
-      <h1 className="text-4xl font-bold text-green-700">Fit im Alltag</h1>
-      <p className="mt-2 text-gray-600">
-        Training, Ernährung und Erholung einfach erklärt.
-      </p>
-    </main>
-  )
-}
+import { Route, Routes } from "react-router";
+import Layout from "./components/Layout";
+import ArticleDetail from "./pages/ArticleDetail";
+import Home from "./pages/Home";
+import Login from "./pages/Login";
+import NotFound from "./pages/NotFound";
 
-export default App
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="articles/:id" element={<ArticleDetail />} />
+        <Route path="login" element={<Login />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  );
+}
