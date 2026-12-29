@@ -7,7 +7,9 @@ interface PaginationProps {
 const buttonClass =
   "cursor-pointer rounded border border-gray-400 px-4 py-2 disabled:cursor-default disabled:opacity-50";
 
+// Button zum Blaettern zwischen den Seiten
 export default function Pagination({ page, pages, onChange }: PaginationProps) {
+  // Bei nur einer Seite sind keine Buttons noetig
   if (pages <= 1) {
     return null;
   }

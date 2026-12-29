@@ -5,6 +5,8 @@ import Home from "./pages/Home";
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
 
+// Legt fest, welche Seite bei welcher Adresse erscheint.
+// Das Layout umschliesst alle Seiten, * faengt unbekannte Adressen ab
 export default function App() {
   return (
     <Routes>

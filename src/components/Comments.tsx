@@ -9,6 +9,7 @@ interface CommentsProps {
   articleId: string;
 }
 
+// Zeigt alle Kommentare eines Artikels, angemeldet auch das Formular
 export default function Comments({ articleId }: CommentsProps) {
   const { user } = useAuth();
   const queryClient = useQueryClient();
@@ -24,6 +25,7 @@ export default function Comments({ articleId }: CommentsProps) {
 
   const createMutation = useMutation({
     mutationFn: createComment,
+    // Laedt die Liste neu, damit der neue Kommentar erscheint
     onSuccess: () =>
       queryClient.invalidateQueries({ queryKey: ["comments", articleId] }),
   });

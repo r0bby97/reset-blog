@@ -1,10 +1,12 @@
 import { Link } from "react-router";
 import type { Article } from "../types";
+import { formatDate } from "../utils/formatDate";
 
 interface ArticleCardProps {
   article: Article;
 }
 
+// Zeigt einen Artikel als Karte auf der Startseite
 export default function ArticleCard({ article }: ArticleCardProps) {
   return (
     <article className="rounded-lg border border-gray-200 p-5 shadow-sm">
@@ -17,7 +19,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
         </Link>
       </h2>
       <time dateTime={article.date} className="text-sm text-gray-600">
-        {new Date(article.date).toLocaleDateString("de-DE")}
+        {formatDate(article.date)}
       </time>
       <p className="mt-3">{article.excerpt}</p>
     </article>

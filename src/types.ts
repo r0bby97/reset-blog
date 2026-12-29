@@ -5,6 +5,8 @@ export interface Article {
   date: string;
   excerpt: string;
   content: string;
+  sourceName: string;
+  sourceUrl: string;
 }
 
 export interface User {
@@ -20,6 +22,7 @@ export interface Comment {
   createdAt: string;
 }
 
+// Antwort von json-server bei Abfragen mit Seitenzahlen
 export interface ArticlePage {
   data: Article[];
   pages: number;

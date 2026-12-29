@@ -1,3 +1,4 @@
+// Muss zu den Kategorien in db.json passen
 const categories = [
   "Training",
   "Ernährung",
@@ -11,6 +12,7 @@ interface CategoryFilterProps {
   onChange: (value: string) => void;
 }
 
+// Auswahlfeld, das die Artikel nach Kategorie filtert
 export default function CategoryFilter({
   value,
   onChange,

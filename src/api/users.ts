@@ -1,7 +1,8 @@
 import type { User } from "../types";
 const API_URL = import.meta.env.VITE_API_URL;
 
-// kein echtes Backend. null beduetet Benutzername oder Passwort falsch
+// Prueft Benutzername und Passwort, nur zur Uebung ohne echtes Backend.
+// null bedeutet: Benutzername oder Passwort ist falsch
 export async function loginUser(
   username: string,
   password: string,
@@ -12,11 +13,12 @@ export async function loginUser(
   );
 
   if (!response.ok) {
-    throw new Error("Die Anmeldung ist Fehlgeschlagen.");
+    throw new Error("Die Anmeldung ist fehlgeschlagen.");
   }
 
   const users: (User & {password: string})[] = await response.json();
   const user = users.find((user) => user.password === password);
 
+  // Das Passwort wird nicht an die App weitergegeben
   return user ? { id: user.id, username: user.username } : null;
 }

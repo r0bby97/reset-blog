@@ -2,99 +2,133 @@
   "articles": [
     {
       "id": "1",
-      "title": "Ganzkörperplan für Anfänger",
+      "title": "Fit werden: So gelingt der Einstieg",
       "category": "Training",
       "date": "2026-12-20",
-      "excerpt": "Zwei bis drei Einheiten pro Woche reichen für den Einstieg.",
-      "content": "Ein Ganzkörperplan trainiert in jeder Einheit alle großen Muskelgruppen. Das ist ideal, wenn du nur zwei- bis dreimal pro Woche Zeit hast.\n\nStarte mit Kniebeugen, Liegestützen, Rudern und Unterarmstütz. Mach von jeder Übung zwei bis drei Durchgänge und achte zuerst auf eine saubere Ausführung."
+      "excerpt": "Zehn Minuten am Tag reichen für den Anfang. So baust du daraus eine feste Routine auf.",
+      "content": "Ein bisschen Bewegung ist besser als gar keine. Du musst nicht sofort ein volles Programm schaffen, sondern kannst langsam anfangen und dich Schritt für Schritt steigern.\n\n## Such dir etwas, das dir Spaß macht\n\nSchreib auf, welche Aktivitäten dich reizen: Spazierengehen, Tanzen, Tennis oder ein Kurs im Fitnessstudio. Probier eine davon aus. Du bleibst eher dabei, wenn du dich auf das Training freust.\n\n## Fang klein an\n\n150 Minuten Bewegung pro Woche klingen am Anfang nach viel. Beginne deshalb mit 10 Minuten am Tag. Alle paar Wochen legst du 5 bis 10 Minuten drauf, bis du an den meisten Tagen mindestens 30 Minuten aktiv bist.\n\n## Trainiere zweimal pro Woche deine Kraft\n\nZum Ausdauertraining gehört auch Krafttraining. Dabei sollten alle großen Muskelgruppen drankommen: Beine, Rücken, Bauch, Brust, Schultern und Arme. Zwei bis drei Sätze pro Muskelgruppe an zwei Tagen in der Woche sind ein guter Richtwert. Schon ein einziger Satz bringt etwas.\n\n## Setz dir ein klares Ziel\n\n„Ich will mich mehr bewegen“ ist schwer zu überprüfen. Besser ist: „Ich gehe diese Woche an drei Tagen 30 Minuten spazieren.“ Überleg dir, wann es am besten passt, zum Beispiel morgens, in der Mittagspause oder nach dem Abendessen. Trag die Termine in den Kalender ein und lass dich vom Handy erinnern.\n\n## Frag im Zweifel nach\n\nWenn du eine Erkrankung hast, zum Beispiel am Herzen, hohen Blutdruck oder Diabetes, sprich vorher mit deiner Ärztin oder deinem Arzt darüber, welche Bewegung für dich passt.",
+      "sourceName": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/weight-management/tips-get-active/tips-starting-physical-activity"
     },
     {
       "id": "2",
-      "title": "Die häufigsten Fehler bei Kniebeugen",
+      "title": "Ausdauer, Kraft und Balance: Was bringt was?",
       "category": "Training",
       "date": "2026-12-17",
-      "excerpt": "Kleine Korrekturen machen die Übung sauberer.",
-      "content": "Viele gehen zu schnell nach unten und verlieren dabei die Spannung im Rumpf. Auch Fersen, die sich vom Boden lösen, kommen oft vor.\n\nÜbe die Bewegung zuerst ohne Gewicht und langsam. Ein Video von der Seite hilft dir, Fehler selbst zu erkennen."
+      "excerpt": "Welche Arten von Bewegung es gibt und woran du merkst, wie anstrengend dein Training ist.",
+      "content": "Bewegung ist nicht gleich Bewegung. Wer die verschiedenen Arten kennt, kann sein Training abwechslungsreich planen.\n\n## Ausdauer\n\nBeim Ausdauertraining bewegst du die großen Muskeln in Armen und Beinen. Dein Herz schlägt schneller und du atmest stärker. Mit der Zeit arbeiten Herz und Lunge dadurch besser. Beispiele sind:\n\n- Gehen, Wandern und Joggen\n- Schwimmen und Wassergymnastik\n- Radfahren und Seilspringen\n- Tanzen, Tennis und Fußball\n\n## Kraft\n\nKrafttraining verbessert die Kraft und Ausdauer deiner Muskeln. Dazu zählen Liegestütze, Sit-ups und Gewichtheben, aber auch Treppensteigen oder Umgraben im Garten.\n\n## Knochen\n\nBei manchen Übungen tragen Füße, Beine oder Arme dein Körpergewicht. Das hilft, die Knochen stark zu machen. Gehen, Laufen, Seilspringen und Gewichtheben gehören dazu. Laufen trainiert also Ausdauer und Knochen zugleich.\n\n## Balance und Beweglichkeit\n\nAuf einem Bein stehen oder rückwärts gehen schult das Gleichgewicht. Dehnübungen und Yoga helfen dir, beweglich zu bleiben.\n\n## Der Sprechtest\n\nWie anstrengend eine Aktivität ist, hängt von deiner Fitness ab. Ein einfacher Test hilft beim Einschätzen: Bei mittlerer Anstrengung kannst du noch sprechen, aber nicht mehr singen. Bei hoher Anstrengung schaffst du nur ein paar Wörter, bevor du Luft holen musst.\n\nMittlere und hohe Anstrengung bringen deinem Herzen mehr als leichte. Aber auch leichte Bewegung ist besser als keine.",
+      "sourceName": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/heart/physical-activity/types"
     },
     {
       "id": "3",
-      "title": "Training zu Hause ohne Geräte",
+      "title": "Wie viel Bewegung pro Woche ist sinnvoll?",
       "category": "Training",
       "date": "2026-12-14",
-      "excerpt": "Für ein gutes Training brauchst du nur etwas Platz.",
-      "content": "Mit dem eigenen Körpergewicht kannst du überall trainieren. Kniebeugen, Ausfallschritte, Liegestütze und Unterarmstütz sind eine gute Grundlage.\n\nWird eine Übung zu leicht, mach sie langsamer oder wähle eine schwierigere Variante."
+      "excerpt": "150 Minuten pro Woche sind das Ziel. So teilst du sie dir gut ein.",
+      "content": "Die Bewegungsempfehlungen des US-Gesundheitsministeriums nennen klare Zahlen für Erwachsene. Sie helfen dir, dein eigenes Pensum einzuschätzen.\n\n## Das Ziel für die Woche\n\n- 150 Minuten mit mittlerer Anstrengung, zum Beispiel zügiges Gehen\n- oder 75 Minuten mit hoher Anstrengung, zum Beispiel Laufen\n- dazu an mindestens zwei Tagen Krafttraining\n\nDu kannst beides mischen. Als Faustregel zählen zwei Minuten mit mittlerer Anstrengung so viel wie eine Minute mit hoher Anstrengung.\n\n## Weniger zählt auch\n\nWenn du bisher kaum aktiv warst, musst du die 150 Minuten nicht sofort erreichen. Schon 60 Minuten mittlere Bewegung pro Woche wirken sich positiv aus. Steigere dich nach und nach.\n\n## Mehr geht immer\n\nWer 300 Minuten pro Woche schafft, hat noch mehr davon. Wichtig ist, die Bewegung über die Woche zu verteilen, statt alles an einem Tag nachzuholen.\n\n## So könnte deine Woche aussehen\n\n- Montag: 30 Minuten zügig gehen\n- Dienstag: Krafttraining für den ganzen Körper\n- Mittwoch: 30 Minuten Rad fahren\n- Freitag: Krafttraining und 30 Minuten gehen\n- Sonntag: 60 Minuten wandern\n\nZusammen sind das 150 Minuten Ausdauer und zwei Krafteinheiten.\n\n## Ab 65 Jahren\n\nFür ältere Menschen gelten grundsätzlich die gleichen Empfehlungen. Zusätzlich sind Übungen für das Gleichgewicht sinnvoll, wenn ein Risiko für Stürze besteht. Wer eine chronische Erkrankung hat, sollte vorher ärztlich klären, welche Bewegung geeignet ist.",
+      "sourceName": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/heart/physical-activity/tips"
     },
     {
       "id": "4",
-      "title": "Eiweiß im Alltag",
+      "title": "Gesund essen: Kleine Schritte mit Wirkung",
       "category": "Ernährung",
       "date": "2026-12-11",
-      "excerpt": "Welche Lebensmittel viel Eiweiß liefern.",
-      "content": "Eiweiß ist ein wichtiger Baustein für deine Muskeln. Gute Quellen sind Hülsenfrüchte, Quark, Joghurt, Eier, Fisch und Tofu.\n\nPlane zu jeder Mahlzeit eine Eiweißquelle ein. So musst du nicht lange rechnen."
+      "excerpt": "Du musst nicht alles auf einmal umstellen. Ein oder zwei Änderungen pro Woche reichen.",
+      "content": "Gesund essen heißt vor allem: abwechslungsreich essen und möglichst wenig stark verarbeitete Produkte. Dafür musst du nicht deinen ganzen Speiseplan umwerfen.\n\n## Was auf den Teller gehört\n\n- Gemüse wie Brokkoli, Karotten, Spinat und Paprika\n- Obst wie Beeren, Äpfel, Orangen und Bananen\n- Vollkornprodukte wie Haferflocken, Vollkornbrot und Naturreis\n- Eiweißquellen wie Eier, Fisch, Fleisch, Bohnen, Linsen und Nüsse\n- Milchprodukte oder angereicherte pflanzliche Alternativen\n- gesunde Fette, zum Beispiel aus Olivenöl, Nüssen und Avocados\n\n## Einfach austauschen\n\nSuch dir für diese Woche ein oder zwei Änderungen aus:\n\n- Sprudelwasser statt Limonade\n- Naturjoghurt mit Obst statt gesüßtem Joghurt\n- im Ofen backen oder in der Pfanne braten statt frittieren\n\n## Schlau einkaufen\n\nSchreib vorher eine Einkaufsliste und kauf nur, was darauf steht. Geh nicht hungrig los, sonst landet mehr im Wagen als geplant. Obst und Gemüse sind oft günstiger, wenn sie Saison haben oder im Angebot sind.\n\n## Das Etikett lesen\n\nSchau bei verpackten Lebensmitteln zuerst, auf welche Menge sich die Angaben beziehen. Vergleiche dann ähnliche Produkte miteinander. Weniger Zucker, Salz und gesättigte Fettsäuren und dafür mehr Ballaststoffe sind meist die bessere Wahl.\n\n## Unterwegs\n\nNimm dir Obst oder ungesalzene Nüsse mit. Im Restaurant sind gedünstete, gebackene oder gegrillte Gerichte eine gute Alternative zu Frittiertem.",
+      "sourceName": "Office of Disease Prevention and Health Promotion (ODPHP)",
+      "sourceUrl": "https://odphp.health.gov/myhealthfinder/health-conditions/diabetes/eat-healthy"
     },
     {
       "id": "5",
-      "title": "Meal Prep für die Arbeitswoche",
+      "title": "Die richtige Portion finden",
       "category": "Ernährung",
       "date": "2026-12-08",
-      "excerpt": "Einmal kochen, mehrere Tage gut essen.",
-      "content": "Koche am Sonntag eine größere Menge Reis oder Kartoffeln und bereite Gemüse vor. Daraus stellst du unter der Woche schnell verschiedene Gerichte zusammen.\n\nFülle die Portionen in gut schließende Dosen und stell sie in den Kühlschrank. Was du erst später essen möchtest, frierst du ein."
+      "excerpt": "Nicht nur was du isst, ist wichtig, sondern auch wie viel. Diese Tipps helfen zu Hause.",
+      "content": "Eine Portion ist die Menge, die du dir auf den Teller legst. Die Portionsangabe auf der Packung ist etwas anderes: Auf sie beziehen sich die Nährwerte. Sie ist keine Empfehlung, wie viel du essen sollst.\n\n## Ein Beispiel\n\nAuf einer Tiefkühllasagne stehen 280 Kalorien pro Portion. In der Packung sind aber vier Portionen. Isst du die halbe Packung, sind das zwei Portionen und damit 560 Kalorien.\n\n## Tipps für zu Hause\n\n- Iss vom Teller und nicht direkt aus der Tüte.\n- Nimm kleinere Teller, Schüsseln und Gläser.\n- Iss langsam. Bis dein Gehirn merkt, dass du satt bist, vergehen mindestens 15 Minuten.\n- Lass den Fernseher aus und konzentriere dich auf das Essen.\n- Iss zu festen Zeiten. Wer Mahlzeiten auslässt, isst später oft mehr.\n- Teile große Packungen mit Snacks gleich in kleine Portionen auf.\n\n## Reste einfrieren\n\nWenn du zu viel gekocht hast, frier den Rest gleich ein. So kommst du nicht in Versuchung, alles aufzuessen. In einzelnen Portionen eingefroren hast du außerdem ein fertiges Essen für einen anderen Tag.\n\n## Hunger oder Langeweile?\n\nManchmal essen wir, obwohl wir gar keinen Hunger haben. Dann hilft Ablenkung, zum Beispiel eine kurze Runde um den Block. Wenn du trotzdem etwas möchtest, greif zu Obst, einer Handvoll Nüsse oder Karotten mit Hummus.\n\nDu musst nicht für immer alles abmessen. Es reicht, wenn du es eine Zeit lang machst, bis du ein Gefühl für die Mengen bekommst. Wie viel Energie du brauchst, hängt unter anderem von Alter, Größe, Gewicht und Bewegung ab.",
+      "sourceName": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/weight-management/just-enough-food-portions"
     },
     {
       "id": "6",
-      "title": "Gesund einkaufen mit kleinem Budget",
+      "title": "Gut essen im Restaurant und mit kleinem Budget",
       "category": "Ernährung",
       "date": "2026-12-05",
-      "excerpt": "Gutes Essen muss nicht teuer sein.",
-      "content": "Haferflocken, Linsen, Kartoffeln und Gemüse der Saison sind günstig und vielseitig. Tiefkühlgemüse ist eine praktische Ergänzung.\n\nSchreib vor dem Einkauf einen kurzen Essensplan. So kaufst du nur, was du wirklich brauchst."
+      "excerpt": "Auswärts essen und Geld sparen passt gut zu einer gesunden Ernährung.",
+      "content": "Zu Hause hast du selbst in der Hand, was und wie viel auf dem Teller landet. Im Restaurant und beim Einkaufen mit wenig Geld ist das schwieriger. Mit ein paar einfachen Regeln klappt es trotzdem.\n\n## Im Restaurant\n\n- Teile dir ein Gericht oder nimm die Hälfte mit nach Hause.\n- Meide Buffets, bei denen du so viel essen kannst, wie du willst.\n- Bestell eine oder zwei Vorspeisen statt eines großen Hauptgerichts.\n- Lass dir das Dressing getrennt vom Salat bringen.\n- Nimm bei Getränken die kleine Größe.\n- Hör auf, wenn du satt bist, und genieß die Gesellschaft.\n\n## Ist die große Portion wirklich günstiger?\n\nOft kosten die großen Pommes nur ein paar Cent mehr als die kleinen. Das wirkt wie ein gutes Angebot. Am Ende bekommst du aber vor allem mehr Kalorien, als dein Körper braucht. Überleg deshalb kurz, ob du die größere Menge wirklich möchtest.\n\n## Gesund essen mit wenig Geld\n\n- Kauf Obst und Gemüse, das gerade Saison hat.\n- Vergleiche die Preise. Der Wochenmarkt ist nicht immer günstiger als der Supermarkt.\n- Kauf nur so viel, wie du verbrauchst. Dann musst du nichts wegwerfen.\n- Halte dich bei verpackten Lebensmitteln an die angegebene Portion, dann reicht die Packung länger.\n\nAuch tiefgekühltes Gemüse ist eine gute Wahl. Es hält lange, und du kannst genau die Menge nehmen, die du gerade brauchst.",
+      "sourceName": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/weight-management/just-enough-food-portions"
     },
     {
       "id": "7",
-      "title": "Overnight Oats in fünf Minuten",
+      "title": "Couscous mit Karotten, Walnüssen und Rosinen",
       "category": "Rezepte",
       "date": "2026-12-02",
-      "excerpt": "Ein Frühstück, das morgens schon fertig ist.",
-      "content": "Verrühre 50 g Haferflocken mit 150 ml Milch oder Haferdrink und zwei Löffeln Joghurt. Stell alles über Nacht in den Kühlschrank.\n\nAm Morgen kommen Obst und ein paar Nüsse dazu. Fertig ist dein Frühstück."
+      "excerpt": "Leicht süß, etwas nussig und in weniger als 20 Minuten fertig.",
+      "content": "Dieser Couscous passt zu fast jedem Hauptgericht und schmeckt auch allein. Das Rezept reicht für 4 Portionen als Beilage. Du brauchst etwa 5 Minuten zum Vorbereiten und 12 Minuten zum Kochen.\n\n## Zutaten\n\n- 180 g Couscous, am besten aus Vollkorn\n- 1 TL Olivenöl\n- 2 EL grob gehackte Walnüsse\n- 1/4 TL Salz\n- 1 Prise schwarzer Pfeffer\n- 1/2 TL Zimt\n- 320 ml Wasser\n- 2 EL Rosinen\n- 1 kleine Karotte, geraspelt oder in dünnen Scheiben\n\n## Zubereitung\n\nGib Couscous, Olivenöl, Walnüsse, Salz, Pfeffer und Zimt in einen Topf. Erhitze alles bei mittlerer Hitze und rühre dabei, bis der Couscous leicht braun wird.\n\nGieß langsam das Wasser dazu. Danach kommen Rosinen und Karotte in den Topf. Leg den Deckel auf und lass alles bei starker Hitze aufkochen.\n\nNimm den Topf vom Herd und lass den Couscous 10 Minuten ziehen. Lockere ihn zum Schluss mit einer Gabel auf und serviere ihn sofort.\n\n## Nährwerte pro Portion\n\nEine Portion hat etwa 218 Kalorien, 6 g Eiweiß, 4 g Fett, 39 g Kohlenhydrate und 3 g Ballaststoffe.",
+      "sourceName": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/couscous-carrots-walnuts-and"
     },
     {
       "id": "8",
-      "title": "Schnelle Bowl mit viel Eiweiß",
+      "title": "Linsensuppe für kalte Tage",
       "category": "Rezepte",
       "date": "2026-11-29",
-      "excerpt": "Kichererbsen, Reis und Gemüse in einer Schüssel.",
-      "content": "Gib gekochten Reis in eine Schüssel und leg Kichererbsen, Gurke, Paprika und Edamame darauf.\n\nFür die Soße verrührst du Joghurt mit Zitronensaft, Salz und Pfeffer. Tofu oder Ei passen ebenfalls gut dazu."
+      "excerpt": "Eine herzhafte Suppe für mehrere Tage, die am nächsten Tag noch besser schmeckt.",
+      "content": "Diese Suppe wärmt an kalten Tagen und lässt sich gut vorkochen. Das Rezept ergibt etwa 11 kleine Portionen. Für weniger Personen kannst du die Mengen einfach halbieren.\n\n## Zutaten\n\n- 2 EL Olivenöl\n- 2 mittelgroße Karotten, gewürfelt\n- 2 Stangen Sellerie, klein geschnitten\n- 1 kleine Zwiebel, gehackt\n- 2 Knoblauchzehen, fein gehackt\n- 1 TL getrockneter Oregano\n- 1 TL getrocknetes Basilikum\n- 1/2 TL schwarzer Pfeffer\n- 400 g getrocknete Linsen\n- 1 Dose stückige Tomaten (400 g)\n- 500 ml Gemüsebrühe\n- 1,5 Liter Wasser\n\n## Zubereitung\n\nErhitze das Öl in einem großen Topf bei mittlerer Hitze. Brate Karotten, Sellerie und Zwiebel an, bis die Zwiebel weich ist.\n\nRühr Knoblauch, Oregano, Basilikum und Pfeffer unter und lass alles 2 Minuten mitbraten. Gib dann die Linsen und die Tomaten dazu und gieß Brühe und Wasser auf.\n\nLeg den Deckel auf und lass die Suppe aufkochen. Danach köchelt sie bei kleiner Hitze mindestens eine Stunde, bis die Linsen weich sind.\n\n## Aufbewahren\n\nStell die Reste in den Kühlschrank und wärm sie auf dem Herd oder in der Mikrowelle auf. Am nächsten Tag schmeckt die Suppe sogar noch besser.\n\n## Nährwerte pro Portion\n\nEine Portion (etwa 240 ml) hat ungefähr 151 Kalorien, 9 g Eiweiß, 3 g Fett, 24 g Kohlenhydrate und 7 g Ballaststoffe.",
+      "sourceName": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/lentil-soup"
     },
     {
       "id": "9",
-      "title": "Warum Schlaf zum Training gehört",
-      "category": "Erholung",
+      "title": "Kichererbsensalat mit Tomaten und Oregano",
+      "category": "Rezepte",
       "date": "2026-11-26",
-      "excerpt": "Pausen sind ein Teil des Trainings.",
-      "content": "Nach dem Training braucht dein Körper Zeit, um sich zu erholen. Schlaf spielt dabei eine wichtige Rolle.\n\nGeh möglichst immer zur gleichen Zeit ins Bett und leg das Handy eine halbe Stunde vorher weg."
+      "excerpt": "Ein sättigender Salat ganz ohne Kochen, fertig in 15 Minuten.",
+      "content": "Für diesen Salat brauchst du keinen Herd. Er eignet sich als leichtes Abendessen oder zum Mitnehmen für die Mittagspause. Das Rezept reicht für 4 Portionen.\n\n## Zutaten\n\n- 1 Dose Kichererbsen (etwa 400 g), möglichst mit wenig Salz\n- 300 g Kirschtomaten\n- 1 EL Olivenöl\n- 1 TL Balsamico-Essig\n- 2 EL frischer Oregano, gehackt, oder 1 TL getrockneter\n- 1 Prise schwarzer Pfeffer\n- 1/2 TL Kräutermischung ohne Salz\n- 4 Blätter Römersalat\n\n## Zubereitung\n\nGieß die Kichererbsen ab und spül sie gründlich mit Wasser ab. Dadurch enthält der Salat weniger Salz. Wasch die Tomaten und schneide sie in Hälften. Gib beides in eine große Schüssel.\n\nVerrühr in einer kleinen Schüssel Öl, Essig, Oregano, Pfeffer und die Kräutermischung mit einem Schneebesen, bis sich Öl und Essig verbinden.\n\nGieß das Dressing über den Salat und misch alles vorsichtig. Leg in jede Schale ein Salatblatt und verteil die Kichererbsen darauf.\n\n## Dazu passt\n\nEin knuspriges Brot ist ideal, um das restliche Dressing aufzutunken.\n\n## Nährwerte pro Portion\n\nEine Portion hat etwa 265 Kalorien, 12 g Eiweiß, 10 g Fett, 35 g Kohlenhydrate und 10 g Ballaststoffe.",
+      "sourceName": "National Heart, Lung, and Blood Institute (NHLBI)",
+      "sourceUrl": "https://www.nhlbi.nih.gov/health/heart-healthy-living/healthy-foods/healthy-eating-recipes/tuscan-beans-tomatoes-and-oregano"
     },
     {
       "id": "10",
-      "title": "Was tun bei Muskelkater?",
+      "title": "Besser schlafen: Was du selbst tun kannst",
       "category": "Erholung",
       "date": "2026-11-23",
-      "excerpt": "Leichte Bewegung statt voller Belastung.",
-      "content": "Muskelkater entsteht oft nach ungewohnten Übungen und vergeht meist nach einigen Tagen von selbst.\n\nEin Spaziergang oder lockeres Radfahren tut vielen gut. Bei starken oder anhaltenden Schmerzen solltest du ärztlichen Rat einholen."
+      "excerpt": "Die meisten Erwachsenen brauchen mindestens sieben Stunden. Diese Gewohnheiten helfen dabei.",
+      "content": "Schlaf hält Körper und Kopf gesund. Die meisten Erwachsenen brauchen sieben Stunden oder mehr pro Nacht. Wichtig ist aber nicht nur die Dauer, sondern auch, dass du dich morgens ausgeruht fühlst.\n\n## Warum sich guter Schlaf lohnt\n\nWer genug schläft, ist oft besser gelaunt und weniger gestresst. Du kannst klarer denken, dir Dinge besser merken und triffst eher gute Entscheidungen. Müdigkeit am Steuer ist dagegen eine häufige Ursache für Unfälle.\n\n## Tagsüber\n\n- Geh nach draußen ans Tageslicht, am besten schon am Vormittag.\n- Leg dein Training eher auf den früheren Tag und nicht direkt vor das Schlafengehen.\n- Trink am späten Nachmittag und Abend keinen Kaffee, schwarzen Tee oder Cola.\n- Halte ein Nickerchen kurz, höchstens 20 Minuten.\n\n## Am Abend\n\n- Iss kurz vor dem Schlafen nichts Schweres mehr.\n- Trink wenig oder keinen Alkohol, denn er kann den Schlaf stören.\n- Sorg dafür, dass dein Schlafzimmer dunkel und ruhig ist.\n- Lass Handy, Computer und Fernseher draußen.\n- Geh jeden Tag zur gleichen Zeit ins Bett und steh zur gleichen Zeit auf, auch am Wochenende.\n\n## Wenn du wach liegst\n\nBist du nach 20 Minuten immer noch wach, steh wieder auf. Mach etwas Ruhiges, zum Beispiel lesen, bis du müde wirst.\n\n## Wann du Hilfe holen solltest\n\nAb und zu schlecht zu schlafen ist normal. Wenn du aber regelmäßig schlecht schläfst oder trotz genug Schlaf müde bist, sprich mit deiner Ärztin oder deinem Arzt. Ein Schlaftagebuch über eine Woche hilft beim Gespräch.",
+      "sourceName": "Office of Disease Prevention and Health Promotion (ODPHP)",
+      "sourceUrl": "https://odphp.health.gov/myhealthfinder/healthy-living/mental-health-and-relationships/get-enough-sleep"
     },
     {
       "id": "11",
-      "title": "Dranbleiben, wenn die Lust fehlt",
-      "category": "Motivation",
+      "title": "Entspannung lernen: Vier Methoden im Überblick",
+      "category": "Erholung",
       "date": "2026-11-20",
-      "excerpt": "So überstehst du Tage ohne Motivation.",
-      "content": "Nimm dir an schlechten Tagen nur zehn Minuten vor. Oft machst du dann doch weiter, und wenn nicht, hast du trotzdem etwas getan.\n\nFeste Termine helfen mehr als gute Vorsätze. Trag dein Training deshalb in den Kalender ein."
+      "excerpt": "Atemübungen, Muskelentspannung und mehr: So kommt dein Körper zur Ruhe.",
+      "content": "Entspannung ist das Gegenteil der Stressreaktion: Der Atem wird langsamer, der Blutdruck sinkt und das Herz schlägt ruhiger. Dieser Zustand lässt sich mit verschiedenen Methoden üben.\n\n## Atemübungen\n\nDu konzentrierst dich auf langsame, tiefe Atemzüge. Leg dabei eine Hand auf den Bauch und spür, wie er sich hebt und senkt. Das geht fast überall und braucht keine Vorbereitung.\n\n## Progressive Muskelentspannung\n\nDu spannst nacheinander verschiedene Muskeln an und lässt sie wieder locker. Fang zum Beispiel mit den Händen an und geh dann über Arme und Schultern bis zu den Füßen.\n\n## Fantasiereise\n\nDu stellst dir einen Ort oder eine Situation vor, die du mit Ruhe verbindest, etwa einen Strand oder einen Waldweg. Ziel ist, dass sich das ruhige Gefühl auch im Körper einstellt.\n\n## Autogenes Training\n\nDu lenkst deine Aufmerksamkeit mit einfachen Sätzen auf deinen Körper, zum Beispiel: „Mein Arm wird schwer.“ Diese Methode braucht etwas Übung.\n\n## So probierst du es aus\n\n- Such dir eine Methode aus, die dir sympathisch ist.\n- Nimm dir ein paar Minuten an einem ruhigen Ort.\n- Bleib eine Weile dabei, bevor du etwas anderes versuchst.\n\nAuch Yoga, Meditation, Tai-Chi und Massagen können entspannend wirken.\n\n## Gut zu wissen\n\nEntspannungsübungen ersetzen keine Behandlung. Wenn Beschwerden, Ängste oder eine gedrückte Stimmung länger anhalten, hol dir bitte ärztliche Hilfe.",
+      "sourceName": "National Center for Complementary and Integrative Health (NCCIH)",
+      "sourceUrl": "https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know"
     },
     {
       "id": "12",
-      "title": "Kleine Gewohnheiten für den Alltag",
+      "title": "In vier Phasen zur neuen Gewohnheit",
       "category": "Motivation",
       "date": "2026-11-17",
-      "excerpt": "Kleine Schritte, die du wirklich durchhältst.",
-      "content": "Nimm die Treppe, geh in der Mittagspause eine Runde und stell dir ein Glas Wasser an den Schreibtisch.\n\nFang mit einer einzigen Gewohnheit an. Erst wenn sie selbstverständlich ist, kommt die nächste dazu."
+      "excerpt": "Vom ersten Gedanken bis zur Routine: Finde heraus, wo du gerade stehst.",
+      "content": "Alte Gewohnheiten sind hartnäckig. Es braucht Zeit, bis aus einer Änderung eine neue Routine wird. Dabei durchläufst du meist vier Phasen.\n\n## 1. Nachdenken\n\nDu überlegst, etwas zu ändern, bist aber noch nicht so weit. Schreib auf, was dafür und was dagegen spricht. Was wäre in deinem Leben besser, wenn du es schaffst?\n\n## 2. Vorbereiten\n\nDu hast dich entschieden und machst einen Plan. Fang mit kleinen Schritten an, zum Beispiel: „Ich gehe dreimal pro Woche 10 Minuten spazieren.“ Überleg dir auch, was dich aufhalten könnte und wie du damit umgehst.\n\n## 3. Handeln\n\nDu setzt deinen Plan um. In dieser Phase hilft es dir, wenn du:\n\n- deine Fortschritte aufschreibst,\n- notierst, wie du dich dabei gefühlt hast,\n- deine Ziele regelmäßig überprüfst,\n- dich für deine Mühe belohnst.\n\n## 4. Dranbleiben\n\nNach mehr als sechs Monaten gehört die Änderung zu deinem Alltag. Jetzt geht es darum, dass es nicht langweilig wird. Probier neue Aktivitäten oder Rezepte aus und such dir Menschen, die mitmachen.\n\n## Rückschläge gehören dazu\n\nEin Rückschlag bedeutet nicht, dass du gescheitert bist. Jeder erlebt das. Erinnere dich daran, warum du angefangen hast, und mach so bald wie möglich weiter.",
+      "sourceName": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/diet-nutrition/changing-habits-better-health"
+    },
+    {
+      "id": "13",
+      "title": "Keine Zeit, keine Lust? So bleibst du trotzdem aktiv",
+      "category": "Motivation",
+      "date": "2026-11-14",
+      "excerpt": "Fünf typische Hindernisse und was du dagegen tun kannst.",
+      "content": "Fast jeder kennt Gründe, warum es mit dem Sport gerade nicht klappt. Für die häufigsten gibt es einfache Lösungen.\n\n## „Ich habe keine Zeit.“\n\nTeil dir die Bewegung auf. Auch 10 Minuten zählen. Geh in der Mittagspause oder nach dem Abendessen 15 Minuten spazieren, nimm die Treppe oder steig eine Haltestelle früher aus.\n\n## „Ich habe keine Lust.“\n\nProbier etwas Neues aus, zum Beispiel Tanzen oder Wassergymnastik. Verabrede dich mit Freunden oder melde dich zu einem Kurs an. Wenn andere auf dich warten, sagst du nicht so leicht ab.\n\n## „Das Wetter ist schlecht.“\n\nMit einer Regenjacke oder warmer Kleidung kannst du trotzdem nach draußen. Such dir für richtig schlechte Tage etwas für drinnen, etwa ein kurzes Training mit einer App.\n\n## „Sport ist mir zu teuer.“\n\nSpazierengehen und Laufen kosten nichts. Viele Übungen kannst du zu Hause nur mit deinem Körpergewicht machen. Auch Sportvereine sind oft günstiger als ein Fitnessstudio.\n\n## „Alleine schaffe ich das nicht.“\n\nSchreib auf, wer dich unterstützen könnte: Partner, Geschwister, Freunde oder Kollegen. Sag ihnen konkret, wie sie dir helfen können. Vielleicht passt jemand auf die Kinder auf oder trainiert gleich mit.\n\n## Such dir ein Hindernis aus\n\nWelcher Satz kommt dir am bekanntesten vor? Nimm dir für diese Woche genau einen Tipp vor und probier ihn aus.",
+      "sourceName": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "sourceUrl": "https://www.niddk.nih.gov/health-information/weight-management/tips-get-active/tips-starting-physical-activity"
     }
   ],
   "comments": [
@@ -116,8 +150,85 @@
       "id": "3",
       "articleId": "7",
       "author": "Anna",
-      "text": "Mit Zimt schmeckt es noch besser.",
+      "text": "Mit Mandeln schmeckt es auch sehr gut.",
       "createdAt": "2026-12-03T07:15:00.000Z"
+    },
+    {
+      "id": "4",
+      "articleId": "2",
+      "author": "Ben",
+      "text": "Den Sprechtest probiere ich beim nächsten Lauf aus.",
+      "createdAt": "2026-12-18T18:20:00.000Z"
+    },
+    {
+      "id": "5",
+      "articleId": "3",
+      "author": "Hannah",
+      "text": "Der Beispielplan für die Woche hilft mir sehr.",
+      "createdAt": "2026-12-15T08:10:00.000Z"
+    },
+    {
+      "id": "6",
+      "articleId": "3",
+      "author": "Robert",
+      "text": "Ich fange erst mal mit 60 Minuten pro Woche an.",
+      "createdAt": "2026-12-15T19:45:00.000Z"
+    },
+    {
+      "id": "7",
+      "articleId": "4",
+      "author": "Anna",
+      "text": "Nicht hungrig einkaufen gehen, das muss ich mir merken.",
+      "createdAt": "2026-12-12T10:05:00.000Z"
+    },
+    {
+      "id": "8",
+      "articleId": "5",
+      "author": "Ben",
+      "text": "Mir war nicht klar, dass sich die Angaben auf der Packung oft nur auf einen Teil beziehen.",
+      "createdAt": "2026-12-09T12:30:00.000Z"
+    },
+    {
+      "id": "9",
+      "articleId": "8",
+      "author": "Hannah",
+      "text": "Habe gleich die doppelte Menge gekocht und den Rest eingefroren.",
+      "createdAt": "2026-11-30T17:40:00.000Z"
+    },
+    {
+      "id": "10",
+      "articleId": "8",
+      "author": "Ben",
+      "text": "Mit etwas Zitronensaft schmeckt sie noch frischer.",
+      "createdAt": "2026-12-01T11:15:00.000Z"
+    },
+    {
+      "id": "11",
+      "articleId": "9",
+      "author": "Robert",
+      "text": "Perfekt für die Mittagspause!",
+      "createdAt": "2026-11-27T11:50:00.000Z"
+    },
+    {
+      "id": "12",
+      "articleId": "10",
+      "author": "Anna",
+      "text": "Seit das Handy nicht mehr am Bett liegt, schlafe ich besser.",
+      "createdAt": "2026-11-24T06:55:00.000Z"
+    },
+    {
+      "id": "13",
+      "articleId": "12",
+      "author": "Hannah",
+      "text": "Ich bin wohl gerade in Phase zwei.",
+      "createdAt": "2026-11-18T20:05:00.000Z"
+    },
+    {
+      "id": "14",
+      "articleId": "13",
+      "author": "Ben",
+      "text": "Beim Satz mit dem Wetter habe ich mich ertappt gefühlt.",
+      "createdAt": "2026-11-15T09:25:00.000Z"
     }
   ],
   "users": [

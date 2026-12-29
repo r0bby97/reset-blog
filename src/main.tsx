@@ -6,8 +6,11 @@ import { AuthProvider } from "./contexts/AuthContext";
 import "./index.css";
 import App from "./App.tsx";
 
+// Speichert geladene Daten zwischen
 const queryClient = new QueryClient();
 
+// useTransitions={false}: Sonst gehen beim schnellen Tippen in der Suche
+// Buchstaben verloren
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>

@@ -1,9 +1,12 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, useParams } from "react-router";
 import { getArticle } from "../api/articles";
+import ArticleContent from "../components/ArticleContent";
 import Comments from "../components/Comments";
+import { formatDate } from "../utils/formatDate";
 import NotFound from "./NotFound";
 
+// Zeigt einen ganzen Artikel mit Quelle und Kommentaren
 export default function ArticleDetail() {
   const { id = "" } = useParams();
   const {
@@ -41,10 +44,14 @@ export default function ArticleDetail() {
       </p>
       <h1 className="mt-1 text-3xl font-bold">{article.title}</h1>
       <time dateTime={article.date} className="text-sm text-gray-600">
-        {new Date(article.date).toLocaleDateString("de-DE")}
+        {formatDate(article.date)}
       </time>
-      <p className="mt-6 leading-relaxed whitespace-pre-line">
-        {article.content}
+      <ArticleContent content={article.content} />
+      <p className="mt-6 text-sm text-gray-600">
+        Übersetzt und bearbeitet nach:{" "}
+        <a href={article.sourceUrl} className="text-green-700 underline">
+          {article.sourceName}
+        </a>
       </p>
       <Comments articleId={article.id} />
     </article>

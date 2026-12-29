@@ -3,6 +3,7 @@ interface SearchBarProps {
   onChange: (value: string) => void;
 }
 
+// Suchfeld fuer den Titel, der Wert liegt in Home
 export default function SearchBar({ value, onChange }: SearchBarProps) {
   return (
     <div>

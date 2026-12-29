@@ -8,6 +8,7 @@ interface ArticleFilter {
   page: number;
 }
 
+// Laedt hoechstens 10 Artikel pro Seite, die neuesten zuerst
 export async function getArticles({
   search,
   category,
@@ -20,6 +21,7 @@ export async function getArticles({
   });
 
   if (search) {
+    // Findet den Suchbegriff auch mitten im Titel
     params.set("title:contains", search);
   }
 
@@ -36,7 +38,7 @@ export async function getArticles({
   return response.json();
 }
 
-// Lädt einen Artikel, null bedeutet: Diesen Artikel gibt es nicht
+// Laedt einen Artikel, null bedeutet: Diesen Artikel gibt es nicht
 export async function getArticle(id: string): Promise<Article | null> {
   const response = await fetch(`${API_URL}/articles/${id}`);
 

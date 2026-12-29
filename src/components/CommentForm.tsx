@@ -3,6 +3,7 @@ import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { useId } from "react";
 
+// Zod prueft diese Regeln vor dem Absenden
 const commentSchema = z.object({
   text: z
     .string()
@@ -20,12 +21,14 @@ interface CommentFormProps {
   onCancel?: () => void;
 }
 
+// Formular fuer neue Kommentare und zum Bearbeiten
 export default function CommentForm({
   label,
   initialText = "",
   onSave,
   onCancel,
 }: CommentFormProps) {
+  // Eindeutige id, weil zwei Formulare gleichzeitig sichtbar sein koennen
   const id = useId();
   const {
     register,
@@ -38,11 +41,13 @@ export default function CommentForm({
     defaultValues: { text: initialText },
   });
 
+  // Speichert den Text und leert danach das Feld
   async function onSubmit({ text }: CommentData) {
     try {
       await onSave(text);
       reset();
     } catch {
+      // Der Text bleibt im Feld stehen, damit nichts verloren geht
       setError("text", {
         message: "Der Kommentar konnte nicht gespeichert werden.",
       });

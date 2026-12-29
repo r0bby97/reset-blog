@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 
+// Erscheint bei unbekannten Adressen und Artikeln
 export default function NotFound() {
   return (
     <>

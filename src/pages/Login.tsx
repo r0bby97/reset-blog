@@ -5,6 +5,7 @@ import { z } from "zod";
 import { loginUser } from "../api/users";
 import { useAuth } from "../contexts/AuthContext";
 
+// Zod prueft diese Regeln vor dem Absenden
 const loginSchema = z.object({
   username: z.string().trim().min(1, "Gib deinen Benutzernamen ein."),
   password: z.string().min(1, "Gib dein Passwort ein."),
@@ -14,6 +15,7 @@ type LoginData = z.infer<typeof loginSchema>;
 
 const inputClass = "mt-1 w-full rounded border border-gray-400 px-3 py-2";
 
+// Seite mit dem Anmeldeformular
 export default function Login() {
   const { user, login } = useAuth();
   const {
@@ -26,6 +28,7 @@ export default function Login() {
     defaultValues: { username: "", password: "" },
   });
 
+  // Prueft die Eingaben ueber die API und meldet den Benutzer an
   async function onSubmit({ username, password }: LoginData) {
     try {
       const foundUser = await loginUser(username, password);
@@ -33,6 +36,7 @@ export default function Login() {
       if (foundUser) {
         login(foundUser);
       } else {
+        // root gilt fuer das ganze Formular, nicht fuer ein einzelnes Feld
         setError("root", {
           message: "Benutzername oder Passwort ist falsch.",
         });
