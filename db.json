@@ -1,5 +1,4 @@
 {
-  "$schema": "./node_modules/json-server/schema.json",
   "articles": [
     {
       "id": "1",
@@ -121,8 +120,17 @@
       "createdAt": "2026-12-03T07:15:00.000Z"
     }
   ],
-    "users": [
-    { "id": "1", "username": "Robert", "password": "Esel122" },
-    { "id": "2", "username": "Hannah", "password": "Katze02" }
-  ]
+  "users": [
+    {
+      "id": "1",
+      "username": "Robert",
+      "password": "Esel122"
+    },
+    {
+      "id": "2",
+      "username": "Hannah",
+      "password": "Katze02"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

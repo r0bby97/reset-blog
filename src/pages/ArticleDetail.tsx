@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link, useParams } from "react-router";
 import { getArticle } from "../api/articles";
+import Comments from "../components/Comments";
 import NotFound from "./NotFound";
 
 export default function ArticleDetail() {
@@ -45,6 +46,7 @@ export default function ArticleDetail() {
       <p className="mt-6 leading-relaxed whitespace-pre-line">
         {article.content}
       </p>
+      <Comments articleId={article.id} />
     </article>
   );
 }

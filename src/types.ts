@@ -11,3 +11,11 @@ export interface User {
   id: string;
   username: string;
 }
+
+export interface Comment {
+  id: string;
+  articleId: string;
+  author: string;
+  text: string;
+  createdAt: string;
+}
