@@ -1,4 +1,5 @@
 import { Link, NavLink } from "react-router";
+import { useAuth } from "../contexts/AuthContext";
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
   isActive
@@ -6,6 +7,8 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
     : "text-gray-600 hover:text-green-700";
 
 export default function Header() {
+  const { user, logout } = useAuth();
+
   return (
     <header className="border-b border-gray-200">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
@@ -16,9 +19,19 @@ export default function Header() {
           <NavLink to="/" end className={linkClass}>
             Artikel
           </NavLink>
-          <NavLink to="/login" className={linkClass}>
-            Anmelden
-          </NavLink>
+          {user ? (
+            <button
+              type="button"
+              onClick={logout}
+              className="cursor-pointer text-gray-600 hover:text-green-700"
+            >
+              {user.username} abmelden
+            </button>
+          ) : (
+            <NavLink to="/login" className={linkClass}>
+              Anmelden
+            </NavLink>
+          )}
         </nav>
       </div>
     </header>

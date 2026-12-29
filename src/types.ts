@@ -6,3 +6,8 @@ export interface Article {
   excerpt: string;
   content: string;
 }
+
+export interface User {
+  id: string;
+  username: string;
+}

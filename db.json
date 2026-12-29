@@ -120,5 +120,9 @@
       "text": "Mit Zimt schmeckt es noch besser.",
       "createdAt": "2026-12-03T07:15:00.000Z"
     }
+  ],
+    "users": [
+    { "id": "1", "username": "Robert", "password": "Esel122" },
+    { "id": "2", "username": "Hannah", "password": "Katze02" }
   ]
 }
