@@ -1,10 +1,33 @@
-import type { Article } from "../types";
+import type { Article, ArticlePage } from "../types";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
-// Lädt alle Artikel, die neuesten zuerst
-export async function getArticles(): Promise<Article[]> {
-  const response = await fetch(`${API_URL}/articles?_sort=-date`);
+interface ArticleFilter {
+  search: string;
+  category: string;
+  page: number;
+}
+
+export async function getArticles({
+  search,
+  category,
+  page,
+}: ArticleFilter): Promise<ArticlePage> {
+  const params = new URLSearchParams({
+    _sort: "-date",
+    _page: String(page),
+    _per_page: "10",
+  });
+
+  if (search) {
+    params.set("title:contains", search);
+  }
+
+  if (category) {
+    params.set("category", category);
+  }
+
+  const response = await fetch(`${API_URL}/articles?${params}`);
 
   if (!response.ok) {
     throw new Error("Die Artikel konnten nicht geladen werden.");
@@ -22,7 +45,7 @@ export async function getArticle(id: string): Promise<Article | null> {
   }
 
   if (!response.ok) {
-    throw new Error("Der Artikel konnte nicht geladen werden.")
+    throw new Error("Der Artikel konnte nicht geladen werden.");
   }
 
   return response.json();

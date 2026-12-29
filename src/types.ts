@@ -19,3 +19,8 @@ export interface Comment {
   text: string;
   createdAt: string;
 }
+
+export interface ArticlePage {
+  data: Article[];
+  pages: number;
+}
