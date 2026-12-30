@@ -77,7 +77,7 @@ eigenen Browser sichtbar.
 Zum Ausprobieren gibt es einen Beispielbenutzer:
 
 - **Benutzername:** `Robert`
-- **Passwort:** `Esel122`
+- **Passwort:** `secret123`
 
 ## Projekt starten
 

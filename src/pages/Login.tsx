@@ -59,7 +59,7 @@ export default function Login() {
       {import.meta.env.MODE === "demo" && (
         <p className="mt-4 rounded-lg border border-gray-200 bg-card p-4 text-sm">
           Zum Ausprobieren: Benutzername <strong>Robert</strong>, Passwort{" "}
-          <strong>Esel122</strong>. Deine Kommentare bleiben nur in diesem
+          <strong>secret123</strong>. Deine Kommentare bleiben nur in diesem
           Browser gespeichert.
         </p>
       )}
