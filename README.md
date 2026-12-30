@@ -2,6 +2,8 @@
 
 Mehr Energie. Weniger Stress. Dein Reset für den Alltag.
 
+**[Live-Demo öffnen](https://r0bby97.github.io/reset-blog/)**
+
 Reset ist ein Blog über Training, Ernährung, Erholung und Motivation.
 Besucher können Artikel lesen, durchsuchen und nach Kategorien filtern.
 Angemeldete Benutzer können außerdem Kommentare schreiben und ihre eigenen
@@ -33,7 +35,7 @@ einfache Benutzerverwaltung haben.
 | Benutzerinteraktion | Kommentare schreiben und bearbeiten, An- und Abmelden |
 | Suche, Filter und Seiten | Suche nach Titel, Filter nach Kategorie, maximal 10 Artikel pro Seite |
 | Styling | Tailwind CSS, angepasst für Handy, Tablet und Desktop |
-| Dokumentation | Kommentare im Code und eine Reflexion in dieser README |
+| Dokumentation | Kommentare im Code und diese README |
 
 ## Zusätzlich umgesetzt
 
@@ -47,8 +49,9 @@ Diese Punkte waren nicht verlangt:
   Navigation benutzbar
 - **Lazy Loading:** Einige Seiten werden erst beim Öffnen geladen. Der erste
   Aufruf braucht dadurch rund 30 % weniger JavaScript
-- **Tests:** 16 automatische Tests für wichtige Funktionen
-- **GitHub Actions:** prüft bei jedem Pull Request Code, Tests und Build
+- **Tests:** 20 automatische Tests für wichtige Funktionen
+- **GitHub Actions:** prüft bei jedem Pull Request Code, Tests und Build und
+  veröffentlicht die Live-Demo
 - **Docker:** startet App und Test-API mit einem Befehl
 
 ## Technik
@@ -63,6 +66,13 @@ Diese Punkte waren nicht verlangt:
 - json-server als Test-API
 - Docker und nginx
 - GitHub Actions
+
+## Live-Demo
+
+Die [Live-Demo](https://r0bby97.github.io/reset-blog/) läuft auf GitHub Pages.
+Dort gibt es keinen Server, deshalb kommen die Daten direkt aus dem Browser.
+Kommentare lassen sich schreiben, bearbeiten und löschen, sind aber nur im
+eigenen Browser sichtbar. Die Zugangsdaten stehen auf der Anmeldeseite.
 
 ## Projekt starten
 
@@ -100,6 +110,7 @@ src/
 ├── api/          Anfragen an die Test-API
 ├── components/   wiederverwendbare Teile wie Header, Karten und Formulare
 ├── contexts/     Anmeldestatus
+├── demo/         Daten für die Live-Demo ohne Server
 ├── hooks/        eigene Hooks
 ├── pages/        eine Komponente pro Seite
 ├── stores/       gespeicherte Merkliste
@@ -117,36 +128,3 @@ Die Leserkommentare sind ausgedacht.
 
 Die Anmeldung dient nur zur Übung. json-server schützt keine Passwörter
 und prüft keine Berechtigungen.
-
-## Reflexion
-
-Am schönsten war für mich der Moment, als die Seite zum ersten Mal richtig
-angezeigt wurde. Ab da konnte ich sie Schritt für Schritt erweitern und habe
-jede Änderung direkt gesehen. Mit Tailwind ging das Gestalten richtig schnell.
-Auch die Live-Suche finde ich super, weil sie sofort reagiert.
-
-Schwieriger waren die Sachen, die ich vorher noch nie benutzt hatte. Das fing
-schon mit json-server an. Die Aufgabe hat ihn zwar vorgegeben, aber eine eigene
-Test-API mit eigenen Daten hatte ich bis dahin noch nicht aufgebaut. Ich musste
-mir also erst überlegen, wie Artikel, Kommentare und Benutzer in der `db.json`
-aussehen sollen und wie ein Kommentar zu seinem Artikel findet.
-
-Genau da kam auch gleich das erste Problem: `comments?articleId=1` hat einfach
-nichts gefunden. Der Grund war, dass json-server aus der `1` eine Zahl macht,
-die ID in meinen Daten aber ein Text ist. Mit `articles/1?_embed=comments` hat
-es dann geklappt, weil die Kommentare so direkt mit dem Artikel geladen werden.
-
-Bei der Suche fiel beim Testen auf, dass beim schnellen Tippen Buchstaben
-verloren gehen können. Der Suchbegriff steht in der Adresse, und React Router
-aktualisiert sie leicht verzögert. Mit `useTransitions={false}` war das
-behoben. Damit die Karten beim Suchen und Blättern nicht flackern, bleiben mit
-`keepPreviousData` die alten so lange stehen, bis die neuen da sind.
-
-Ein kleiner Fehler kam erst ganz am Ende beim letzten Test heraus: Wer sich
-unter einem Artikel angemeldet hat, um zu kommentieren, landete danach auf der
-Startseite und musste den Artikel neu suchen. Jetzt gibt der Link die Adresse
-des Artikels mit, und nach der Anmeldung geht es genau dort weiter.
-
-Vieles davon kannte ich vorher nicht. Jetzt verstehe ich besser, wie Daten, API
-und Oberfläche zusammenspielen. Und ich habe gemerkt, wie viel man erst findet,
-wenn man die Seite wirklich ausprobiert.
