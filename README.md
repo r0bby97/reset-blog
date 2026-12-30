@@ -4,7 +4,8 @@ Mehr Energie. Weniger Stress. Dein Reset für den Alltag.
 
 Reset ist ein Blog über Training, Ernährung, Erholung und Motivation.
 Besucher können Artikel lesen, durchsuchen und nach Kategorien filtern.
-Angemeldete Benutzer können außerdem Kommentare schreiben und bearbeiten.
+Angemeldete Benutzer können außerdem Kommentare schreiben und ihre eigenen
+bearbeiten oder löschen.
 
 Fitness und Gesundheit haben in meinem Leben einen großen Stellenwert.
 Außerdem wird das Thema immer beliebter. Deshalb habe ich mich dafür
@@ -19,7 +20,7 @@ Das Projekt ist meine Abschlussarbeit im React-Kurs von velpTEC.
 - Übersicht mit Artikelkarten und eine eigene Seite für jeden Artikel
 - Suche nach Titel, Filter nach Kategorie und Seitenzahlen
 - An- und Abmelden mit Beispielbenutzern
-- Kommentare lesen, schreiben und eigene bearbeiten
+- Kommentare lesen, schreiben und eigene bearbeiten oder löschen
 - Hinweise beim Laden, bei Fehlern und bei unbekannten Seiten
 - Angepasst für Handy, Tablet und Desktop
 
@@ -103,7 +104,6 @@ wenn man die Seite wirklich ausprobiert.
 
 **Extras**
 
-- [ ] Dark Mode
 - [ ] Merkliste für Artikel
 - [ ] Automatische Tests
 - [ ] Profilseite nur für angemeldete Benutzer

@@ -9,7 +9,7 @@ interface ArticleCardProps {
 // Zeigt einen Artikel als Karte auf der Startseite
 export default function ArticleCard({ article }: ArticleCardProps) {
   return (
-    <article className="rounded-lg border border-gray-200 p-5 shadow-sm">
+    <article className="rounded-lg border border-gray-200 bg-card p-5 shadow-sm">
       <p className="text-sm font-semibold text-orange-700">
         {article.category}
       </p>

@@ -1,1 +1,23 @@
 @import "tailwindcss";
+
+/* Eigene Farbe fuer Karten, daraus entsteht die Klasse bg-card */
+@theme {
+  --color-card: #ffffff;
+}
+
+/* Dunkles Design: Die Klasse dark am html-Element tauscht die Farben aus. */
+.dark {
+  color-scheme: dark;
+  background-color: #191919;
+  color: #e6e6e4;
+
+  --color-card: #252525;
+  --color-white: #191919;
+  --color-gray-200: #383836;
+  --color-gray-400: #757575;
+  --color-gray-600: #9b9b9b;
+  --color-green-700: #6fb58a;
+  --color-green-800: #8cc7a2;
+  --color-orange-700: #d9935a;
+  --color-red-700: #e5736b;
+}

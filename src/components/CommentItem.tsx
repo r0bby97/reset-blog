@@ -45,7 +45,7 @@ export default function CommentItem({ comment }: CommentItemProps) {
   }
 
   return (
-    <li className="rounded-lg border border-gray-200 p-4">
+    <li className="rounded-lg border border-gray-200 bg-card p-4">
       <p className="font-semibold">{comment.author}</p>
       <time dateTime={comment.createdAt} className="text-sm text-gray-600">
         {formatDate(comment.createdAt)}
