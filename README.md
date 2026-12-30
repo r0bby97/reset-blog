@@ -15,14 +15,40 @@ Das Projekt ist meine Abschlussarbeit im React-Kurs von velpTEC.
 
 ![Startseite mit Suche, Kategorien und Artikelkarten](docs/screenshot.jpg)
 
-## Funktionen
+## Aufgabenstellung
 
-- Übersicht mit Artikelkarten und eine eigene Seite für jeden Artikel
-- Suche nach Titel, Filter nach Kategorie und Seitenzahlen
-- An- und Abmelden mit Beispielbenutzern
-- Kommentare lesen, schreiben und eigene bearbeiten oder löschen
-- Hinweise beim Laden, bei Fehlern und bei unbekannten Seiten
-- Angepasst für Handy, Tablet und Desktop
+Entwickelt werden sollte eine interaktive Webanwendung, die einen Blog
+darstellt. Sie sollte Artikel anzeigen, Kommentare ermöglichen und eine
+einfache Benutzerverwaltung haben. Das Ergebnis soll auch für das Portfolio
+und für Bewerbungen nutzbar sein.
+
+## Umgesetzte Anforderungen
+
+| Anforderung | Umsetzung |
+| --- | --- |
+| Setup und Struktur | React-Projekt mit Vite und TypeScript, Ordner nach Aufgaben getrennt |
+| Grundlegende Komponenten | Header, Footer, Navigation, Artikelkarten und Detailseite |
+| Datenverwaltung | State und Props, Artikel und Kommentare werden mit `fetch` geladen |
+| Benutzerinteraktion | Kommentare schreiben und bearbeiten, An- und Abmelden |
+| Suche, Filter und Seiten | Suche nach Titel, Filter nach Kategorie, maximal 10 Artikel pro Seite |
+| Styling | Tailwind CSS, angepasst für Handy, Tablet und Desktop |
+| Dokumentation | Kommentare im Code und eine Reflexion in dieser README |
+
+## Zusätzlich umgesetzt
+
+Diese Punkte waren nicht verlangt:
+
+- **Kommentare löschen:** nur eigene und erst nach einer Rückfrage
+- **Merkliste:** Artikel merken, getrennt für jeden Benutzer. Die Seite ist
+  nur nach der Anmeldung erreichbar
+- **Dark Mode:** umschaltbar, die Auswahl bleibt gespeichert
+- **Fehlermeldung statt leerer Seite:** Stürzt eine Seite ab, bleibt die
+  Navigation benutzbar
+- **Lazy Loading:** Einige Seiten werden erst beim Öffnen geladen. Der erste
+  Aufruf braucht dadurch rund 30 % weniger JavaScript
+- **Tests:** 16 automatische Tests für wichtige Funktionen
+- **GitHub Actions:** prüft bei jedem Pull Request Code, Tests und Build
+- **Docker:** startet App und Test-API mit einem Befehl
 
 ## Technik
 
@@ -30,8 +56,12 @@ Das Projekt ist meine Abschlussarbeit im React-Kurs von velpTEC.
 - React Router für die Seiten
 - TanStack Query und `fetch` zum Laden und Speichern der Daten
 - React Hook Form und Zod für die Formulare
+- Zustand für die Merkliste
 - Tailwind CSS für die Gestaltung
+- Vitest und React Testing Library für die Tests
 - json-server als Test-API
+- Docker und nginx
+- GitHub Actions
 
 ## Projekt starten
 
@@ -46,6 +76,22 @@ npm run dev      # App auf http://localhost:5173
 Die Adresse der API steht in `.env`. Die Beispielbenutzer für die
 Anmeldung stehen in `db.json`.
 
+### Mit Docker
+
+```bash
+docker compose up --build
+```
+
+Die App läuft dann auf http://localhost:8080. Port 4000 muss frei sein.
+Neue Kommentare verschwinden wieder, wenn die Container mit
+`docker compose down` entfernt werden.
+
+### Tests
+
+```bash
+npm test
+```
+
 ## Projektstruktur
 
 ```text
@@ -55,6 +101,7 @@ src/
 ├── contexts/     Anmeldestatus
 ├── hooks/        eigene Hooks
 ├── pages/        eine Komponente pro Seite
+├── stores/       gespeicherte Merkliste
 ├── types.ts      gemeinsame Typen
 └── utils/        Datumsformat
 ```
@@ -108,7 +155,7 @@ wenn man die Seite wirklich ausprobiert.
 
 **Abgabe**
 
-- [ ] Funktionen, Technik und Reflexion in der README aktualisieren
+- [ ] Reflexion in der README aktualisieren
 - [ ] Screenshot erneuern
 - [ ] Diese Checkliste löschen
 - [ ] ZIP ohne `node_modules` und `dist` erstellen und testen
