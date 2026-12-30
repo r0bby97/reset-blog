@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
-import { updateComment } from "../api/comments";
+import { deleteComment, updateComment } from "../api/comments";
 import { useAuth } from "../contexts/AuthContext";
 import type { Comment } from "../types";
 import { formatDate } from "../utils/formatDate";
@@ -15,7 +15,7 @@ export default function CommentItem({ comment }: CommentItemProps) {
   const { user } = useAuth();
   const queryClient = useQueryClient();
   const [isEditing, setIsEditing] = useState(false);
-  // Nur eigene Kommentare lassen sich bearbeiten
+  // Nur eigene Kommentare lassen sich bearbeiten und loeschen
   const isOwnComment = comment.author === user?.username;
 
   const updateMutation = useMutation({
@@ -28,6 +28,21 @@ export default function CommentItem({ comment }: CommentItemProps) {
       setIsEditing(false);
     },
   });
+
+  const deleteMutation = useMutation({
+    mutationFn: () => deleteComment(comment.id),
+    onSuccess: () =>
+      queryClient.invalidateQueries({
+        queryKey: ["comments", comment.articleId],
+      }),
+  });
+
+  // Fragt vor dem Loeschen nach, weil es sich nicht rueckgaengig machen laesst
+  function handleDelete() {
+    if (window.confirm("Möchtest du diesen Kommentar wirklich löschen?")) {
+      deleteMutation.mutate();
+    }
+  }
 
   return (
     <li className="rounded-lg border border-gray-200 p-4">
@@ -48,13 +63,30 @@ export default function CommentItem({ comment }: CommentItemProps) {
       )}
 
       {isOwnComment && !isEditing && (
-        <button
-          type="button"
-          onClick={() => setIsEditing(true)}
-          className="mt-2 cursor-pointer text-green-700 underline"
-        >
-          Bearbeiten
-        </button>
+        <div className="mt-2 flex gap-4">
+          <button
+            type="button"
+            onClick={() => setIsEditing(true)}
+            disabled={deleteMutation.isPending}
+            className="cursor-pointer text-green-700 underline"
+          >
+            Bearbeiten
+          </button>
+          <button
+            type="button"
+            onClick={handleDelete}
+            disabled={deleteMutation.isPending}
+            className="cursor-pointer text-red-700 underline"
+          >
+            Löschen
+          </button>
+        </div>
+      )}
+
+      {deleteMutation.isError && (
+        <p role="alert" className="mt-2 text-red-700">
+          {deleteMutation.error.message}
+        </p>
       )}
     </li>
   );

@@ -53,3 +53,14 @@ export async function updateComment(
 
   return response.json();
 }
+
+// Loescht einen Kommentar dauerhaft
+export async function deleteComment(id: string): Promise<void> {
+  const response = await fetch(`${API_URL}/comments/${id}`, {
+    method: "DELETE",
+  });
+
+  if (!response.ok) {
+    throw new Error("Der Kommentar konnte nicht gelöscht werden.");
+  }
+}

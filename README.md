@@ -101,10 +101,6 @@ wenn man die Seite wirklich ausprobiert.
 
 > Nur für mich, vor der Abgabe löschen.
 
-**Pflicht**
-
-- [ ] Eigene Kommentare löschen
-
 **Extras**
 
 - [ ] Dark Mode
