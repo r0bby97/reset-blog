@@ -1,0 +1,51 @@
+name: Live-Demo
+
+# Startet nach jeder Aenderung auf main oder von Hand
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Erlaubt das Veroeffentlichen auf GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Veroeffentlicht immer nur eine Version gleichzeitig
+concurrency:
+  group: pages
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Code auschecken
+        uses: actions/checkout@v7
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Pakete installieren
+        run: npm ci
+
+      - name: Tests ausführen
+        run: npm test -- --run
+
+      - name: Demo erstellen
+        run: npm run build:demo
+
+      - name: Demo hochladen
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - name: Demo veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v5
