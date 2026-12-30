@@ -72,7 +72,12 @@ Diese Punkte waren nicht verlangt:
 Die [Live-Demo](https://r0bby97.github.io/reset-blog/) läuft auf GitHub Pages.
 Dort gibt es keinen Server, deshalb kommen die Daten direkt aus dem Browser.
 Kommentare lassen sich schreiben, bearbeiten und löschen, sind aber nur im
-eigenen Browser sichtbar. Die Zugangsdaten stehen auf der Anmeldeseite.
+eigenen Browser sichtbar.
+
+Zum Ausprobieren gibt es einen Beispielbenutzer:
+
+- **Benutzername:** `Robert`
+- **Passwort:** `Esel122`
 
 ## Projekt starten
 
