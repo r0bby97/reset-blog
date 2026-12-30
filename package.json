@@ -7,6 +7,7 @@
     "dev": "vite",
     "server": "json-server --port 4000 db.json",
     "build": "tsc -b && vite build",
+    "build:demo": "tsc -b && vite build --mode demo --base=/reset-blog/ && cp dist/index.html dist/404.html",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest"

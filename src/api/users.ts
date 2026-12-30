@@ -1,4 +1,6 @@
 import type { User } from "../types";
+import { apiFetch } from "./apiFetch";
+
 const API_URL = import.meta.env.VITE_API_URL;
 
 // Prueft Benutzername und Passwort, nur zur Uebung ohne echtes Backend.
@@ -7,7 +9,7 @@ export async function loginUser(
   username: string,
   password: string,
 ): Promise<User | null> {
-  const response = await fetch(
+  const response = await apiFetch(
     // encodeURIComponent behaelt Sonderzeichen im Namen bei
     `${API_URL}/users?username=${encodeURIComponent(username)}`,
   );

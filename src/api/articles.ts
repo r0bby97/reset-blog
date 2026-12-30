@@ -1,4 +1,5 @@
 import type { Article, ArticlePage } from "../types";
+import { apiFetch } from "./apiFetch";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
@@ -29,7 +30,7 @@ export async function getArticles({
     params.set("category", category);
   }
 
-  const response = await fetch(`${API_URL}/articles?${params}`);
+  const response = await apiFetch(`${API_URL}/articles?${params}`);
 
   if (!response.ok) {
     throw new Error("Die Artikel konnten nicht geladen werden.");
@@ -40,7 +41,7 @@ export async function getArticles({
 
 // Laedt einen Artikel, null bedeutet: Diesen Artikel gibt es nicht
 export async function getArticle(id: string): Promise<Article | null> {
-  const response = await fetch(`${API_URL}/articles/${id}`);
+  const response = await apiFetch(`${API_URL}/articles/${id}`);
 
   if (response.status === 404) {
     return null;
