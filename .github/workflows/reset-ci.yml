@@ -1,11 +1,8 @@
 name: Reset CI
 
-# Startet nur, wenn sich im Blog oder in dieser Datei etwas aendert
+# Startet bei jedem Pull Request
 on:
   pull_request:
-    paths:
-      - 'Projektarbeit_React/**'
-      - '.github/workflows/reset-ci.yml'
 
 # Der Ablauf darf den Code nur lesen
 permissions:
@@ -14,9 +11,6 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: Projektarbeit_React
     steps:
       - name: Code auschecken
         uses: actions/checkout@v7
@@ -26,7 +20,6 @@ jobs:
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: Projektarbeit_React/package-lock.json
 
       - name: Pakete installieren
         run: npm ci
