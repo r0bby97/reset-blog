@@ -79,6 +79,17 @@ Zum Ausprobieren gibt es einen Beispielbenutzer:
 - **Benutzername:** `Robert`
 - **Passwort:** `secret123`
 
+### Lighthouse
+
+Startseite der Live-Demo, gemessen am 30.12.2026:
+
+| Bereich | Handy | Desktop |
+| --- | --- | --- |
+| Leistung | 100 | 100 |
+| Barrierefreiheit | 100 | 100 |
+| Best Practices | 100 | 100 |
+| SEO | 100 | 100 |
+
 ## Projekt starten
 
 ```bash
