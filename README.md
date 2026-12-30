@@ -13,14 +13,15 @@ entschieden.
 
 Das Projekt ist meine Abschlussarbeit im React-Kurs von velpTEC.
 
-![Startseite mit Suche, Kategorien und Artikelkarten](docs/screenshot.jpg)
+| Hell | Dunkel |
+| --- | --- |
+| ![Startseite im hellen Design](docs/screenshot-light.jpg) | ![Startseite im dunklen Design](docs/screenshot-dark.jpg) |
 
 ## Aufgabenstellung
 
 Entwickelt werden sollte eine interaktive Webanwendung, die einen Blog
 darstellt. Sie sollte Artikel anzeigen, Kommentare ermöglichen und eine
-einfache Benutzerverwaltung haben. Das Ergebnis soll auch für das Portfolio
-und für Bewerbungen nutzbar sein.
+einfache Benutzerverwaltung haben.
 
 ## Umgesetzte Anforderungen
 
@@ -144,19 +145,3 @@ behoben. Damit die Karten beim Suchen und Blättern nicht flackern, bleiben mit
 Vieles davon kannte ich vorher nicht. Jetzt verstehe ich besser, wie Daten, API
 und Oberfläche zusammenspielen. Und ich habe gemerkt, wie viel man erst findet,
 wenn man die Seite wirklich ausprobiert.
-
-## Checkliste
-
-> Nur für mich, vor der Abgabe löschen.
-
-**Extras**
-
-- [ ] Deutsch und Englisch
-
-**Abgabe**
-
-- [ ] Reflexion in der README aktualisieren
-- [ ] Screenshot erneuern
-- [ ] Diese Checkliste löschen
-- [ ] ZIP ohne `node_modules` und `dist` erstellen und testen
-- [ ] ZIP in Moodle hochladen (Frist: 15.05.2027)
