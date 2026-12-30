@@ -105,7 +105,6 @@ wenn man die Seite wirklich ausprobiert.
 **Extras**
 
 - [ ] Merkliste für Artikel
-- [ ] Automatische Tests
 - [ ] Profilseite nur für angemeldete Benutzer
 - [ ] Deutsch und Englisch
 
