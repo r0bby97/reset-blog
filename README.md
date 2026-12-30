@@ -4,6 +4,11 @@ Mehr Energie. Weniger Stress. Dein Reset für den Alltag.
 
 **[Live-Demo öffnen](https://r0bby97.github.io/reset-blog/)**
 
+> **In English:** Reset is a fitness and health blog built with React and
+> TypeScript. Visitors can search and filter articles, and signed-in users can
+> write comments. It was my final project in velpTEC's React course. The rest
+> of this README and the app itself are in German.
+
 Reset ist ein Blog über Training, Ernährung, Erholung und Motivation.
 Besucher können Artikel lesen, durchsuchen und nach Kategorien filtern.
 Angemeldete Benutzer können außerdem Kommentare schreiben und ihre eigenen
