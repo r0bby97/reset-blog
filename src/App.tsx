@@ -1,11 +1,14 @@
+import { lazy } from "react";
 import { Route, Routes } from "react-router";
 import Layout from "./components/Layout";
 import ProtectedRoute from "./components/ProtectedRoute";
-import ArticleDetail from "./pages/ArticleDetail";
-import Bookmarks from "./pages/Bookmarks";
 import Home from "./pages/Home";
-import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
+
+// lazy laedt diese Seiten erst, wenn sie geoeffnet werden
+const ArticleDetail = lazy(() => import("./pages/ArticleDetail"));
+const Bookmarks = lazy(() => import("./pages/Bookmarks"));
+const Login = lazy(() => import("./pages/Login"));
 
 // Legt fest, welche Seite bei welcher Adresse erscheint.
 // Das Layout umschliesst alle Seiten, * faengt unbekannte Adressen ab
