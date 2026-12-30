@@ -5,6 +5,11 @@
   --color-card: #ffffff;
 }
 
+/* Haelt den Platz fuer den Scrollbalken frei, sonst springt die Seite */
+html {
+  scrollbar-gutter: stable;
+}
+
 /* Dunkles Design: Die Klasse dark am html-Element tauscht die Farben aus. */
 .dark {
   color-scheme: dark;
