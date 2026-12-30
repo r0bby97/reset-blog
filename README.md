@@ -142,6 +142,11 @@ aktualisiert sie leicht verzögert. Mit `useTransitions={false}` war das
 behoben. Damit die Karten beim Suchen und Blättern nicht flackern, bleiben mit
 `keepPreviousData` die alten so lange stehen, bis die neuen da sind.
 
+Ein kleiner Fehler kam erst ganz am Ende beim letzten Test heraus: Wer sich
+unter einem Artikel angemeldet hat, um zu kommentieren, landete danach auf der
+Startseite und musste den Artikel neu suchen. Jetzt gibt der Link die Adresse
+des Artikels mit, und nach der Anmeldung geht es genau dort weiter.
+
 Vieles davon kannte ich vorher nicht. Jetzt verstehe ich besser, wie Daten, API
 und Oberfläche zusammenspielen. Und ich habe gemerkt, wie viel man erst findet,
 wenn man die Seite wirklich ausprobiert.
