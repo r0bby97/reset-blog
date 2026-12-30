@@ -66,7 +66,12 @@ export default function Comments({ articleId }: CommentsProps) {
         />
       ) : (
         <p className="mt-6">
-          <Link to="/login" className="text-green-700 underline">
+          {/* from: Nach der Anmeldung geht es bei diesem Artikel weiter */}
+          <Link
+            to="/login"
+            state={{ from: `/articles/${articleId}` }}
+            className="text-green-700 underline"
+          >
             Melde dich an
           </Link>
           , um einen Kommentar zu schreiben.
