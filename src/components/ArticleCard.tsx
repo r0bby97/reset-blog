@@ -1,12 +1,13 @@
 import { Link } from "react-router";
 import type { Article } from "../types";
 import { formatDate } from "../utils/formatDate";
+import BookmarkButton from "./BookmarkButton";
 
 interface ArticleCardProps {
   article: Article;
 }
 
-// Zeigt einen Artikel als Karte auf der Startseite
+// Zeigt einen Artikel als Karte auf der Startseite und in der Merkliste
 export default function ArticleCard({ article }: ArticleCardProps) {
   return (
     <article className="rounded-lg border border-gray-200 bg-card p-5 shadow-sm">
@@ -22,6 +23,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
         {formatDate(article.date)}
       </time>
       <p className="mt-3">{article.excerpt}</p>
+      <BookmarkButton articleId={article.id} />
     </article>
   );
 }

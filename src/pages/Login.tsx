@@ -1,6 +1,6 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
-import { Navigate } from "react-router";
+import { Navigate, useLocation } from "react-router";
 import { z } from "zod";
 import { loginUser } from "../api/users";
 import { useAuth } from "../contexts/AuthContext";
@@ -18,6 +18,7 @@ const inputClass = "mt-1 w-full rounded border border-gray-400 px-3 py-2";
 // Seite mit dem Anmeldeformular
 export default function Login() {
   const { user, login } = useAuth();
+  const { state } = useLocation();
   const {
     register,
     handleSubmit,
@@ -46,9 +47,9 @@ export default function Login() {
     }
   }
 
-  // Wer angemeldet ist, braucht das Formular nicht
+  // Wer angemeldet ist, kommt zur vorherigen Seite oder zur Startseite
   if (user) {
-    return <Navigate to="/" replace />;
+    return <Navigate to={state?.from ?? "/"} replace />;
   }
 
   return (

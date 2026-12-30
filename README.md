@@ -104,8 +104,6 @@ wenn man die Seite wirklich ausprobiert.
 
 **Extras**
 
-- [ ] Merkliste für Artikel
-- [ ] Profilseite nur für angemeldete Benutzer
 - [ ] Deutsch und Englisch
 
 **Abgabe**

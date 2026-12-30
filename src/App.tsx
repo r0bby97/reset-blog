@@ -1,6 +1,8 @@
 import { Route, Routes } from "react-router";
 import Layout from "./components/Layout";
+import ProtectedRoute from "./components/ProtectedRoute";
 import ArticleDetail from "./pages/ArticleDetail";
+import Bookmarks from "./pages/Bookmarks";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
@@ -14,6 +16,9 @@ export default function App() {
         <Route index element={<Home />} />
         <Route path="articles/:id" element={<ArticleDetail />} />
         <Route path="login" element={<Login />} />
+        <Route element={<ProtectedRoute />}>
+          <Route path="bookmarks" element={<Bookmarks />} />
+        </Route>
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

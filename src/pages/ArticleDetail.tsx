@@ -5,6 +5,7 @@ import ArticleContent from "../components/ArticleContent";
 import Comments from "../components/Comments";
 import { formatDate } from "../utils/formatDate";
 import NotFound from "./NotFound";
+import BookmarkButton from "../components/BookmarkButton";
 
 // Zeigt einen ganzen Artikel mit Quelle und Kommentaren
 export default function ArticleDetail() {
@@ -46,6 +47,7 @@ export default function ArticleDetail() {
       <time dateTime={article.date} className="text-sm text-gray-600">
         {formatDate(article.date)}
       </time>
+      <BookmarkButton articleId={article.id} />
       <ArticleContent content={article.content} />
       <p className="mt-6 text-sm text-gray-600">
         Übersetzt und bearbeitet nach:{" "}
